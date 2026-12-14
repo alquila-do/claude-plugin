@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alquila-do": {
+      "type": "http",
+      "url": "https://www.alquila.do/mcp/public"
+    }
+  }
+}

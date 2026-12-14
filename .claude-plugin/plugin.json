@@ -1,0 +1,21 @@
+{
+  "name": "alquila-do",
+  "displayName": "Alquila.do",
+  "version": "1.0.0",
+  "description": "Search and publish real estate listings in the Dominican Republic with Alquila.do. Find rentals and sales by city, neighborhood, price, and bedrooms, then create a draft, upload photos, and publish after signing in with your Alquila.do account.",
+  "author": {
+    "name": "Alquila.do",
+    "email": "hola@alquila.do",
+    "url": "https://www.alquila.do"
+  },
+  "homepage": "https://www.alquila.do",
+  "repository": "https://github.com/alquila-do/claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "real-estate",
+    "dominican-republic",
+    "rentals",
+    "listings",
+    "alquiler"
+  ]
+}
